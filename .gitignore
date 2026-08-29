@@ -1,0 +1,20 @@
+# Compiled binaries
+*.exe
+*.out
+*.app
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+
+# IDE / editor files
+.vs/
+.vscode/
+.idea/
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
